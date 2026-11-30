@@ -24,5 +24,6 @@ College:
 - National University Clark (2026-present)
 
  # My Projects
- [Midterm Lab Task 1](https://github.com/aldrin702/aldrin-johns-repository/tree/6c79db838e1b08fe14162c1294bf8ea7596ce190/Matrix)
- [Midterm Lab Task 3](https://github.com/aldrin702/aldrin-johns-repository/tree/088baa8a46d0ff99786908f69bae2a0229a90bde/StudentGradeMan)
+ - [Midterm Lab Task 1](https://github.com/aldrin702/aldrin-johns-repository/tree/6c79db838e1b08fe14162c1294bf8ea7596ce190/Matrix)
+ 
+ - [Midterm Lab Task 3](https://github.com/aldrin702/aldrin-johns-repository/tree/088baa8a46d0ff99786908f69bae2a0229a90bde/StudentGradeMan)
