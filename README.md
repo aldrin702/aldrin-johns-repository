@@ -10,11 +10,15 @@ Pre-School:
 Elementary: 
 
 - Royal International School (2014-2020)
+  - With Honors (Grade 1, Grade 3)
 
 High School:
 
 - Eastern Porac National High School (2020-2022)
 - Royal International School (2022-2026)
+   - With Honors (Grade 10)
+   - With High Honors (Grade 11-12)
+   - Best Presenter in Grade 12 Practical Research
 
 
 College:
