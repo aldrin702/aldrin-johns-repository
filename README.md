@@ -27,5 +27,9 @@ College:
 
  # My Projects
  - [Midterm Lab Task 1](https://github.com/aldrin702/aldrin-johns-repository/tree/6c79db838e1b08fe14162c1294bf8ea7596ce190/Matrix)
+
+ - [Midterm Lab Task 2](https://github.com/aldrin702/aldrin-johns-repository/tree/5fef0e493fd735619e1eb30172e0166a79eb5205/ArrayGrades)
  
  - [Midterm Lab Task 3](https://github.com/aldrin702/aldrin-johns-repository/tree/088baa8a46d0ff99786908f69bae2a0229a90bde/StudentGradeMan)
+
+ - [Midterm Lab Task 4](https://github.com/aldrin702/aldrin-johns-repository/tree/5fef0e493fd735619e1eb30172e0166a79eb5205/Recursion%20%3D%20Exceptions)
